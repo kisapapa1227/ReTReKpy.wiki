@@ -14,7 +14,7 @@ smile1,smile2,>,smil3<br>
 ...</br>
 を作成する。
 **********************************************
-routeAnalyzer.py<br>
+make_reports/routeAnalyzer.py<br>
 substance.txt -> 後処理 -> 反応経路の解析、smiles の画像作成 -> pdf/ppt への可視化<br>
 データベース化などを含めて要検討
 
