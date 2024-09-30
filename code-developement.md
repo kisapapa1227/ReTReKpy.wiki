@@ -8,14 +8,15 @@ exe.py を変更
 * if cui==False:でOriginal(print_route_HTML) の処理を行う。それ以外は、myPrint_route_HTMLを呼び出す。
 * if cui==True: で、外部コマンドで、makeReports/routeAnalyzer.py を呼び出し、レポートを作成。
 **********************************************
-myPrint_route_HTMLで、中間ファイル substance.txt を作成。
-route:#id
-smile1,smile2,>,smil3
-...
+myPrint_route_HTMLで、中間ファイル substance.txt を作成。</br>
+route:#id</br>
+smile1,smile2,>,smil3</br>
+...</br>
 を作成する。
 **********************************************
-routeAnalyzer.py
-substance.txt -> 後処理 -> 反応経路の解析、smiles の画像作成 -> pdf/ppt への可視化
+routeAnalyzer.py</br>
+substance.txt -> 後処理 -> 反応経路の解析、smiles の画像作成 -> pdf/ppt への可視化</br>
+データベース化などを含めて要検討
 
 
 
